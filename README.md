@@ -2,7 +2,7 @@
 
 ## Description
 
-A **production-ready machine learning system** that predicts insurance claim expenses with **86% accuracy** (R² = 0.86), reducing processing errors by **42%** compared to traditional actuarial methods.[1][2]
+A **production-ready machine learning system** that predicts insurance claim expenses with **86% accuracy** (R² = 0.86), reducing processing errors by **42%** compared to traditional actuarial methods.
 
 ### What Problem Does It Solve?
 Insurance companies manually assess claim risk using rule-based systems, leading to ~8% processing errors and inefficient resource allocation. This project automates claims prediction using **Gradient Boosting**, enabling faster processing and accurate risk categorization.
