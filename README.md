@@ -45,5 +45,3 @@ Insurance companies manually assess claim risk using rule-based systems, leading
 - Joblib (model serialization)
 
 ---
-
-## 📁 Project Structure
